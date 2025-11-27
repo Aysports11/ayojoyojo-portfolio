@@ -70,7 +70,7 @@ export default function App() {
         </div>
       </section>
 
-      {/* STATS — EXACTLY LIKE YOUR PHOTO */}
+      {/*PHOTO */}
       <section style={{padding:'120px 40px',background:'#000'}}>
         <div style={{maxWidth:'1200px',margin:'0 auto'}}>
           <h2 style={{textAlign:'center',fontSize:'5rem',marginBottom:'80px',background:'linear-gradient(90deg,#00ffff,#ff00ff)',WebkitBackgroundClip:'text',color:'transparent'}}>
